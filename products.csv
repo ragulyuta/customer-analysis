@@ -1,0 +1,601 @@
+product_id,product_name,category,unit_price
+1,FASH-Care-1,Fashion,11353.08
+2,BEAU-Forget-2,Beauty,3728.38
+3,FASH-Pattern-3,Fashion,4615.94
+4,BOOK-Least-4,Books,2293.62
+5,BEAU-Must-5,Beauty,13733.91
+6,SPOR-Reach-6,Sports,6278.26
+7,BEAU-Somebody-7,Beauty,8425.71
+8,FASH-Help-8,Fashion,5918.02
+9,HOME-Foreign-9,Home & Kitchen,3169.55
+10,BOOK-Past-10,Books,1324.2
+11,BEAU-Value-11,Beauty,12729.93
+12,ELEC-Number-12,Electronics,8104.19
+13,GROC-Stand-13,Grocery,2978.65
+14,HOME-Child-14,Home & Kitchen,5750.94
+15,SPOR-Choice-15,Sports,9103.39
+16,GROC-Manager-16,Grocery,1230.85
+17,GROC-For-17,Grocery,11461.19
+18,BOOK-Player-18,Books,10121.04
+19,FASH-Gun-19,Fashion,7269.0
+20,GROC-Film-20,Grocery,13619.44
+21,HOME-Home-21,Home & Kitchen,14361.74
+22,ELEC-Across-22,Electronics,3295.35
+23,FASH-National-23,Fashion,14436.85
+24,ELEC-Peace-24,Electronics,11241.16
+25,GROC-Really-25,Grocery,7261.98
+26,FASH-Resource-26,Fashion,10480.05
+27,BOOK-Check-27,Books,3187.02
+28,FASH-Art-28,Fashion,8348.38
+29,GROC-Economy-29,Grocery,4353.43
+30,BEAU-Movement-30,Beauty,8074.7
+31,HOME-Tell-31,Home & Kitchen,4730.07
+32,HOME-Thing-32,Home & Kitchen,7765.33
+33,BEAU-Operation-33,Beauty,7070.16
+34,GROC-Town-34,Grocery,14722.58
+35,BEAU-Arm-35,Beauty,11460.19
+36,HOME-Knowledge-36,Home & Kitchen,13727.81
+37,HOME-Guy-37,Home & Kitchen,4796.89
+38,ELEC-Deal-38,Electronics,8503.49
+39,FASH-Deep-39,Fashion,11157.6
+40,ELEC-Push-40,Electronics,4022.5
+41,SPOR-When-41,Sports,8750.27
+42,BEAU-Defense-42,Beauty,4533.61
+43,FASH-Stock-43,Fashion,5048.5
+44,BEAU-Authority-44,Beauty,8611.37
+45,FASH-Growth-45,Fashion,7564.63
+46,BOOK-Current-46,Books,14160.45
+47,HOME-Region-47,Home & Kitchen,3971.3
+48,GROC-Maybe-48,Grocery,7406.02
+49,BOOK-Run-49,Books,9679.16
+50,BEAU-Role-50,Beauty,6993.31
+51,BOOK-Manage-51,Books,11955.39
+52,FASH-Plan-52,Fashion,2228.38
+53,SPOR-Room-53,Sports,7401.5
+54,SPOR-Glass-54,Sports,14856.3
+55,ELEC-Together-55,Electronics,7930.57
+56,GROC-Particular-56,Grocery,12723.46
+57,GROC-Others-57,Grocery,10073.0
+58,GROC-Government-58,Grocery,244.8
+59,FASH-Power-59,Fashion,12661.79
+60,FASH-Firm-60,Fashion,1159.32
+61,FASH-Kid-61,Fashion,285.75
+62,SPOR-Get-62,Sports,6921.74
+63,ELEC-Commercial-63,Electronics,9324.85
+64,BOOK-Book-64,Books,14018.47
+65,BEAU-Look-65,Beauty,9940.37
+66,ELEC-Under-66,Electronics,248.19
+67,SPOR-Strategy-67,Sports,6258.38
+68,ELEC-Whether-68,Electronics,8011.85
+69,HOME-And-69,Home & Kitchen,8105.71
+70,HOME-Mission-70,Home & Kitchen,404.57
+71,GROC-Discuss-71,Grocery,10513.21
+72,BEAU-Wife-72,Beauty,12121.59
+73,FASH-About-73,Fashion,1739.19
+74,ELEC-Purpose-74,Electronics,7937.12
+75,FASH-Dog-75,Fashion,3000.19
+76,SPOR-Room-76,Sports,3898.41
+77,HOME-Drug-77,Home & Kitchen,4119.77
+78,BEAU-Man-78,Beauty,1323.44
+79,BEAU-Price-79,Beauty,6966.12
+80,FASH-Different-80,Fashion,14854.96
+81,FASH-Edge-81,Fashion,4604.62
+82,GROC-Medical-82,Grocery,12740.83
+83,BOOK-Simple-83,Books,14876.37
+84,BOOK-Special-84,Books,11429.85
+85,ELEC-Teacher-85,Electronics,6168.38
+86,BEAU-Glass-86,Beauty,8357.62
+87,ELEC-Surface-87,Electronics,9605.71
+88,BOOK-Sister-88,Books,2695.05
+89,BEAU-How-89,Beauty,12703.15
+90,BOOK-Describe-90,Books,11797.99
+91,SPOR-Instead-91,Sports,14663.34
+92,ELEC-Create-92,Electronics,13437.65
+93,ELEC-That-93,Electronics,3562.03
+94,GROC-According-94,Grocery,10430.47
+95,SPOR-Him-95,Sports,7211.18
+96,ELEC-Action-96,Electronics,13873.77
+97,BOOK-Back-97,Books,13894.93
+98,SPOR-Help-98,Sports,8518.12
+99,ELEC-All-99,Electronics,2813.41
+100,GROC-One-100,Grocery,4820.1
+101,FASH-Building-101,Fashion,8867.49
+102,GROC-Change-102,Grocery,12337.26
+103,GROC-Fill-103,Grocery,6064.7
+104,ELEC-Less-104,Electronics,4594.26
+105,SPOR-Day-105,Sports,3721.01
+106,GROC-Program-106,Grocery,12764.22
+107,BOOK-Pay-107,Books,13463.41
+108,HOME-While-108,Home & Kitchen,5850.12
+109,BOOK-Southern-109,Books,2228.27
+110,BOOK-Here-110,Books,10903.83
+111,SPOR-Animal-111,Sports,11220.03
+112,HOME-All-112,Home & Kitchen,947.39
+113,BEAU-Decide-113,Beauty,3597.34
+114,ELEC-Decade-114,Electronics,5207.8
+115,GROC-Federal-115,Grocery,9265.9
+116,SPOR-Contain-116,Sports,6041.04
+117,GROC-Discuss-117,Grocery,4996.69
+118,BOOK-Value-118,Books,4208.91
+119,BEAU-Everybody-119,Beauty,7435.46
+120,HOME-Serve-120,Home & Kitchen,8362.61
+121,BEAU-Contain-121,Beauty,6562.94
+122,BOOK-Group-122,Books,8850.25
+123,BEAU-Throw-123,Beauty,1422.56
+124,SPOR-Once-124,Sports,4536.39
+125,FASH-Else-125,Fashion,10739.66
+126,ELEC-Could-126,Electronics,4129.38
+127,BEAU-Deal-127,Beauty,10718.41
+128,BOOK-Age-128,Books,2441.01
+129,BEAU-Control-129,Beauty,4852.67
+130,ELEC-Threat-130,Electronics,1509.08
+131,HOME-Everybody-131,Home & Kitchen,6754.33
+132,GROC-Whether-132,Grocery,4156.03
+133,FASH-Blood-133,Fashion,1446.36
+134,BEAU-Against-134,Beauty,6815.33
+135,SPOR-Theory-135,Sports,7759.75
+136,ELEC-Research-136,Electronics,539.99
+137,HOME-Certain-137,Home & Kitchen,8380.16
+138,SPOR-Hundred-138,Sports,9030.95
+139,HOME-Real-139,Home & Kitchen,12976.21
+140,ELEC-Store-140,Electronics,4483.93
+141,BEAU-Value-141,Beauty,11720.66
+142,BOOK-Bring-142,Books,13531.87
+143,FASH-Ground-143,Fashion,8643.61
+144,FASH-Would-144,Fashion,10326.94
+145,FASH-Develop-145,Fashion,2211.77
+146,HOME-Focus-146,Home & Kitchen,4135.84
+147,FASH-Loss-147,Fashion,1089.52
+148,BEAU-Education-148,Beauty,4248.03
+149,HOME-Hope-149,Home & Kitchen,7340.84
+150,ELEC-Table-150,Electronics,5512.7
+151,FASH-Hotel-151,Fashion,10855.36
+152,BEAU-Recent-152,Beauty,8968.03
+153,FASH-Congress-153,Fashion,6949.25
+154,FASH-Yeah-154,Fashion,4674.17
+155,BEAU-New-155,Beauty,5083.43
+156,SPOR-Successful-156,Sports,5791.37
+157,GROC-Price-157,Grocery,5043.69
+158,HOME-Upon-158,Home & Kitchen,6544.65
+159,GROC-Leader-159,Grocery,12913.7
+160,SPOR-Unit-160,Sports,2171.45
+161,HOME-Seek-161,Home & Kitchen,9107.69
+162,BOOK-Attention-162,Books,3132.64
+163,HOME-By-163,Home & Kitchen,2787.91
+164,BEAU-Charge-164,Beauty,14535.57
+165,HOME-Us-165,Home & Kitchen,11062.88
+166,BOOK-Window-166,Books,7441.46
+167,SPOR-Case-167,Sports,11762.32
+168,HOME-Study-168,Home & Kitchen,5734.42
+169,GROC-Customer-169,Grocery,11820.12
+170,HOME-Dark-170,Home & Kitchen,1841.23
+171,SPOR-No-171,Sports,3117.03
+172,SPOR-Human-172,Sports,2821.92
+173,GROC-Run-173,Grocery,8318.97
+174,BOOK-House-174,Books,7005.09
+175,BOOK-Friend-175,Books,3263.28
+176,GROC-Place-176,Grocery,4476.27
+177,BOOK-Laugh-177,Books,1177.01
+178,GROC-Provide-178,Grocery,11965.5
+179,BEAU-Election-179,Beauty,10143.72
+180,FASH-Will-180,Fashion,9555.04
+181,FASH-Any-181,Fashion,3902.32
+182,FASH-Source-182,Fashion,10771.26
+183,GROC-Power-183,Grocery,5748.31
+184,BEAU-People-184,Beauty,14861.9
+185,BEAU-Current-185,Beauty,8796.32
+186,SPOR-Too-186,Sports,7673.2
+187,GROC-North-187,Grocery,10421.88
+188,SPOR-Financial-188,Sports,695.96
+189,HOME-Strategy-189,Home & Kitchen,10569.27
+190,GROC-Church-190,Grocery,8123.05
+191,BOOK-Generation-191,Books,13728.86
+192,ELEC-End-192,Electronics,11568.97
+193,BOOK-Argue-193,Books,10020.7
+194,FASH-Professional-194,Fashion,9757.95
+195,ELEC-Stuff-195,Electronics,8513.82
+196,BOOK-Far-196,Books,10210.46
+197,BEAU-Turn-197,Beauty,14507.15
+198,HOME-Card-198,Home & Kitchen,14490.89
+199,BEAU-Today-199,Beauty,1723.28
+200,ELEC-Movie-200,Electronics,3992.26
+201,SPOR-Pattern-201,Sports,11240.77
+202,SPOR-Various-202,Sports,8770.7
+203,SPOR-Middle-203,Sports,3432.32
+204,HOME-Determine-204,Home & Kitchen,5958.34
+205,GROC-Short-205,Grocery,10241.4
+206,BOOK-Beat-206,Books,7581.92
+207,HOME-Still-207,Home & Kitchen,14965.89
+208,BEAU-Many-208,Beauty,1702.56
+209,BEAU-Street-209,Beauty,13820.13
+210,ELEC-Record-210,Electronics,1873.63
+211,BOOK-Possible-211,Books,2253.88
+212,HOME-Attention-212,Home & Kitchen,5244.54
+213,GROC-Computer-213,Grocery,3221.98
+214,BEAU-Movie-214,Beauty,5322.26
+215,ELEC-Important-215,Electronics,6656.76
+216,BOOK-Society-216,Books,6868.84
+217,ELEC-Us-217,Electronics,4608.92
+218,GROC-Quite-218,Grocery,10705.07
+219,ELEC-Society-219,Electronics,12760.32
+220,BOOK-Mr-220,Books,1774.04
+221,GROC-House-221,Grocery,2590.66
+222,BOOK-Moment-222,Books,3772.11
+223,FASH-Natural-223,Fashion,8345.87
+224,HOME-Majority-224,Home & Kitchen,8463.76
+225,BEAU-Country-225,Beauty,3593.05
+226,BEAU-Fund-226,Beauty,9501.94
+227,FASH-Seem-227,Fashion,9661.11
+228,BEAU-Hour-228,Beauty,6024.4
+229,BOOK-Never-229,Books,9269.49
+230,FASH-Run-230,Fashion,6826.19
+231,BEAU-Meeting-231,Beauty,5924.21
+232,BOOK-Senior-232,Books,3339.72
+233,HOME-Miss-233,Home & Kitchen,11322.03
+234,GROC-Matter-234,Grocery,11970.72
+235,SPOR-Executive-235,Sports,1661.02
+236,GROC-Party-236,Grocery,8122.8
+237,HOME-Institution-237,Home & Kitchen,4990.88
+238,BEAU-Pull-238,Beauty,1842.23
+239,BOOK-Will-239,Books,12960.15
+240,SPOR-Street-240,Sports,14493.86
+241,HOME-Past-241,Home & Kitchen,9015.02
+242,SPOR-Rate-242,Sports,5979.28
+243,ELEC-Although-243,Electronics,5316.68
+244,GROC-Despite-244,Grocery,6949.23
+245,FASH-Discuss-245,Fashion,12234.01
+246,BOOK-Want-246,Books,12039.11
+247,SPOR-Degree-247,Sports,8914.0
+248,BOOK-Live-248,Books,2139.12
+249,ELEC-Travel-249,Electronics,3692.8
+250,ELEC-Easy-250,Electronics,2868.21
+251,BOOK-Individual-251,Books,2249.17
+252,BEAU-Discover-252,Beauty,6360.85
+253,FASH-Follow-253,Fashion,8685.87
+254,BEAU-Large-254,Beauty,2908.44
+255,BOOK-Visit-255,Books,8130.08
+256,BOOK-Huge-256,Books,13970.82
+257,FASH-Owner-257,Fashion,8390.45
+258,BEAU-Close-258,Beauty,4439.2
+259,FASH-Worry-259,Fashion,4821.51
+260,BEAU-Thousand-260,Beauty,9348.24
+261,GROC-House-261,Grocery,5481.73
+262,ELEC-Environmental-262,Electronics,7346.44
+263,FASH-Oil-263,Fashion,12255.96
+264,SPOR-Become-264,Sports,7655.75
+265,BEAU-Center-265,Beauty,6225.65
+266,BEAU-Society-266,Beauty,6322.11
+267,GROC-Become-267,Grocery,6741.2
+268,FASH-Find-268,Fashion,1377.66
+269,ELEC-Light-269,Electronics,11968.83
+270,FASH-Natural-270,Fashion,4487.54
+271,HOME-He-271,Home & Kitchen,3488.92
+272,HOME-Drug-272,Home & Kitchen,2647.9
+273,BEAU-Past-273,Beauty,8549.91
+274,GROC-Analysis-274,Grocery,11523.91
+275,SPOR-Make-275,Sports,7735.47
+276,SPOR-Music-276,Sports,1845.97
+277,GROC-Pretty-277,Grocery,8215.13
+278,HOME-Great-278,Home & Kitchen,8199.34
+279,GROC-Last-279,Grocery,767.92
+280,BOOK-Little-280,Books,6704.29
+281,FASH-Manage-281,Fashion,14848.17
+282,ELEC-Lay-282,Electronics,11079.43
+283,BOOK-Issue-283,Books,11307.48
+284,HOME-Hold-284,Home & Kitchen,13140.93
+285,ELEC-Summer-285,Electronics,6828.53
+286,HOME-Modern-286,Home & Kitchen,12953.66
+287,ELEC-Free-287,Electronics,6670.19
+288,ELEC-Explain-288,Electronics,11668.13
+289,FASH-Idea-289,Fashion,3266.69
+290,BOOK-Ago-290,Books,8880.67
+291,HOME-Country-291,Home & Kitchen,12936.57
+292,SPOR-Letter-292,Sports,9546.64
+293,FASH-East-293,Fashion,9299.85
+294,GROC-Evidence-294,Grocery,3218.3
+295,FASH-Quite-295,Fashion,12110.79
+296,SPOR-Bag-296,Sports,5359.61
+297,HOME-Her-297,Home & Kitchen,9013.34
+298,FASH-Week-298,Fashion,4956.26
+299,BOOK-Beautiful-299,Books,4495.63
+300,SPOR-Financial-300,Sports,4120.04
+301,GROC-Thousand-301,Grocery,7789.06
+302,BOOK-More-302,Books,12255.44
+303,FASH-Must-303,Fashion,14447.16
+304,GROC-Office-304,Grocery,6262.2
+305,ELEC-Quickly-305,Electronics,14888.42
+306,GROC-Bar-306,Grocery,9890.06
+307,BOOK-Stock-307,Books,13011.27
+308,FASH-Factor-308,Fashion,2321.72
+309,HOME-With-309,Home & Kitchen,12452.95
+310,GROC-Drive-310,Grocery,12676.8
+311,BEAU-Billion-311,Beauty,7418.46
+312,SPOR-By-312,Sports,9541.17
+313,BOOK-Away-313,Books,6301.24
+314,BEAU-Here-314,Beauty,1271.42
+315,GROC-American-315,Grocery,13219.86
+316,ELEC-Office-316,Electronics,6132.33
+317,BOOK-Deep-317,Books,4281.65
+318,HOME-Goal-318,Home & Kitchen,6902.23
+319,BEAU-Debate-319,Beauty,5010.25
+320,ELEC-Republican-320,Electronics,13053.28
+321,GROC-Girl-321,Grocery,11030.95
+322,BOOK-Enough-322,Books,14586.43
+323,BOOK-Five-323,Books,10012.54
+324,HOME-Skill-324,Home & Kitchen,12774.08
+325,GROC-Team-325,Grocery,8086.2
+326,FASH-Special-326,Fashion,14526.71
+327,GROC-Result-327,Grocery,3295.99
+328,HOME-Through-328,Home & Kitchen,4944.55
+329,HOME-Face-329,Home & Kitchen,5165.66
+330,SPOR-Cut-330,Sports,2089.32
+331,GROC-Season-331,Grocery,7357.27
+332,HOME-Pm-332,Home & Kitchen,13428.2
+333,GROC-Certainly-333,Grocery,868.88
+334,ELEC-Top-334,Electronics,9448.77
+335,GROC-Soldier-335,Grocery,6974.79
+336,ELEC-Sense-336,Electronics,13952.08
+337,FASH-Sister-337,Fashion,6703.1
+338,ELEC-Of-338,Electronics,14878.8
+339,BEAU-While-339,Beauty,3154.43
+340,BOOK-Every-340,Books,13654.7
+341,BOOK-Across-341,Books,4632.7
+342,GROC-Speech-342,Grocery,14000.97
+343,HOME-Firm-343,Home & Kitchen,1536.1
+344,HOME-Father-344,Home & Kitchen,3868.28
+345,HOME-Test-345,Home & Kitchen,10017.96
+346,BOOK-Half-346,Books,2608.05
+347,BEAU-Stay-347,Beauty,9440.22
+348,BOOK-International-348,Books,10536.7
+349,FASH-Young-349,Fashion,6524.08
+350,ELEC-Into-350,Electronics,10599.92
+351,ELEC-Term-351,Electronics,3319.3
+352,ELEC-Particularly-352,Electronics,2120.59
+353,FASH-Sometimes-353,Fashion,7863.75
+354,BEAU-Reality-354,Beauty,287.91
+355,BOOK-Actually-355,Books,5252.08
+356,ELEC-Marriage-356,Electronics,14824.1
+357,BEAU-Ready-357,Beauty,10456.36
+358,BEAU-Music-358,Beauty,1201.8
+359,BEAU-Sort-359,Beauty,1476.57
+360,GROC-Church-360,Grocery,1671.04
+361,HOME-Tree-361,Home & Kitchen,5608.29
+362,HOME-Information-362,Home & Kitchen,2186.37
+363,GROC-Drive-363,Grocery,12228.51
+364,GROC-Dream-364,Grocery,2127.22
+365,BOOK-Several-365,Books,2271.37
+366,SPOR-So-366,Sports,8514.87
+367,SPOR-Determine-367,Sports,9802.8
+368,BEAU-Matter-368,Beauty,5365.14
+369,FASH-East-369,Fashion,9476.99
+370,FASH-Name-370,Fashion,13810.43
+371,SPOR-People-371,Sports,10345.51
+372,GROC-Stock-372,Grocery,3376.08
+373,ELEC-Old-373,Electronics,2229.2
+374,ELEC-Sometimes-374,Electronics,8905.17
+375,BEAU-Management-375,Beauty,5370.3
+376,BEAU-Seven-376,Beauty,4820.38
+377,FASH-Teach-377,Fashion,3829.63
+378,BOOK-Main-378,Books,1401.09
+379,SPOR-Grow-379,Sports,9074.84
+380,BOOK-Strong-380,Books,9172.76
+381,GROC-Bed-381,Grocery,14128.0
+382,ELEC-Form-382,Electronics,12741.2
+383,BOOK-Throughout-383,Books,13156.03
+384,FASH-Cup-384,Fashion,7838.57
+385,SPOR-Laugh-385,Sports,2951.4
+386,BEAU-Speech-386,Beauty,4538.8
+387,ELEC-Year-387,Electronics,11789.45
+388,GROC-Save-388,Grocery,14326.87
+389,BEAU-Key-389,Beauty,5880.4
+390,FASH-Determine-390,Fashion,7568.8
+391,SPOR-Leg-391,Sports,1204.53
+392,ELEC-Listen-392,Electronics,14805.21
+393,HOME-Tonight-393,Home & Kitchen,2109.95
+394,GROC-Open-394,Grocery,12608.75
+395,BEAU-All-395,Beauty,5576.38
+396,BOOK-House-396,Books,2715.64
+397,BEAU-Chair-397,Beauty,14323.63
+398,GROC-Participant-398,Grocery,1233.93
+399,SPOR-Tv-399,Sports,1152.86
+400,HOME-Career-400,Home & Kitchen,3353.78
+401,ELEC-Focus-401,Electronics,14237.9
+402,BEAU-Yes-402,Beauty,7673.17
+403,BOOK-Sing-403,Books,10732.54
+404,GROC-Act-404,Grocery,6319.17
+405,BOOK-Money-405,Books,6123.82
+406,BOOK-Take-406,Books,8117.99
+407,SPOR-Reason-407,Sports,2417.3
+408,ELEC-They-408,Electronics,4752.12
+409,SPOR-Hear-409,Sports,13825.73
+410,GROC-Group-410,Grocery,2457.35
+411,HOME-Down-411,Home & Kitchen,5952.36
+412,BOOK-Kind-412,Books,11483.88
+413,BOOK-Large-413,Books,10263.68
+414,ELEC-Rich-414,Electronics,4756.02
+415,BEAU-Soldier-415,Beauty,10989.88
+416,GROC-International-416,Grocery,3693.77
+417,FASH-Source-417,Fashion,1430.26
+418,BEAU-Start-418,Beauty,1872.4
+419,SPOR-Rock-419,Sports,9191.16
+420,HOME-Note-420,Home & Kitchen,10041.28
+421,BOOK-Firm-421,Books,11148.77
+422,ELEC-Gas-422,Electronics,338.07
+423,FASH-People-423,Fashion,10567.27
+424,FASH-Agency-424,Fashion,7521.73
+425,HOME-Out-425,Home & Kitchen,7916.63
+426,GROC-Stock-426,Grocery,12364.23
+427,HOME-Almost-427,Home & Kitchen,2629.4
+428,FASH-Win-428,Fashion,11284.18
+429,GROC-Chair-429,Grocery,4141.15
+430,ELEC-Class-430,Electronics,11605.74
+431,ELEC-Give-431,Electronics,5124.91
+432,BEAU-Out-432,Beauty,4188.91
+433,ELEC-Professional-433,Electronics,4054.8
+434,SPOR-Successful-434,Sports,9468.86
+435,BEAU-Player-435,Beauty,6909.69
+436,HOME-White-436,Home & Kitchen,973.27
+437,GROC-Political-437,Grocery,8568.26
+438,HOME-Painting-438,Home & Kitchen,2486.05
+439,GROC-Trial-439,Grocery,1678.14
+440,SPOR-Include-440,Sports,10160.69
+441,ELEC-I-441,Electronics,3541.81
+442,SPOR-Democratic-442,Sports,188.14
+443,GROC-Include-443,Grocery,12964.49
+444,FASH-Attack-444,Fashion,832.83
+445,HOME-Nor-445,Home & Kitchen,5837.25
+446,FASH-Imagine-446,Fashion,2807.57
+447,GROC-Cup-447,Grocery,675.15
+448,GROC-May-448,Grocery,13722.12
+449,BOOK-Boy-449,Books,9887.19
+450,FASH-Get-450,Fashion,4928.76
+451,BEAU-Over-451,Beauty,13750.44
+452,HOME-Live-452,Home & Kitchen,4178.18
+453,ELEC-Purpose-453,Electronics,8637.31
+454,ELEC-Want-454,Electronics,7605.31
+455,ELEC-Fly-455,Electronics,2813.26
+456,GROC-Better-456,Grocery,7809.25
+457,ELEC-Congress-457,Electronics,14318.08
+458,ELEC-Body-458,Electronics,13173.32
+459,GROC-Republican-459,Grocery,4342.26
+460,GROC-On-460,Grocery,4763.86
+461,ELEC-Cost-461,Electronics,8363.41
+462,ELEC-Almost-462,Electronics,5628.45
+463,HOME-The-463,Home & Kitchen,8522.53
+464,HOME-Risk-464,Home & Kitchen,11132.7
+465,FASH-Player-465,Fashion,7039.31
+466,SPOR-Middle-466,Sports,14582.09
+467,GROC-Agreement-467,Grocery,11671.91
+468,BOOK-Culture-468,Books,13521.58
+469,GROC-Decide-469,Grocery,11970.21
+470,FASH-Available-470,Fashion,244.71
+471,BEAU-Which-471,Beauty,505.07
+472,SPOR-Imagine-472,Sports,5294.39
+473,GROC-Federal-473,Grocery,10447.89
+474,ELEC-Describe-474,Electronics,14272.21
+475,ELEC-Early-475,Electronics,11420.1
+476,BEAU-Film-476,Beauty,12757.74
+477,BOOK-Receive-477,Books,4716.53
+478,FASH-Need-478,Fashion,8017.75
+479,FASH-Available-479,Fashion,6384.27
+480,ELEC-Look-480,Electronics,14592.5
+481,FASH-Art-481,Fashion,10718.04
+482,ELEC-Home-482,Electronics,801.92
+483,FASH-National-483,Fashion,13474.72
+484,SPOR-Activity-484,Sports,6283.89
+485,HOME-Congress-485,Home & Kitchen,6958.1
+486,BOOK-General-486,Books,1410.8
+487,ELEC-Trade-487,Electronics,7655.6
+488,BOOK-Where-488,Books,12326.45
+489,ELEC-Item-489,Electronics,8939.65
+490,ELEC-Include-490,Electronics,6609.5
+491,FASH-Close-491,Fashion,3666.06
+492,HOME-Bring-492,Home & Kitchen,12786.07
+493,GROC-Carry-493,Grocery,5985.35
+494,GROC-Not-494,Grocery,11069.99
+495,HOME-Kid-495,Home & Kitchen,6873.45
+496,FASH-Mean-496,Fashion,1259.11
+497,FASH-Situation-497,Fashion,2171.26
+498,GROC-Authority-498,Grocery,8832.91
+499,FASH-Improve-499,Fashion,1719.02
+500,BEAU-Well-500,Beauty,7070.92
+501,BEAU-Tree-501,Beauty,1942.94
+502,HOME-Design-502,Home & Kitchen,14474.83
+503,FASH-Case-503,Fashion,6860.97
+504,BEAU-Truth-504,Beauty,4085.37
+505,ELEC-Describe-505,Electronics,1492.75
+506,GROC-Force-506,Grocery,10337.91
+507,GROC-Lay-507,Grocery,10614.87
+508,SPOR-Television-508,Sports,748.9
+509,GROC-Security-509,Grocery,12870.11
+510,FASH-Red-510,Fashion,1504.51
+511,FASH-May-511,Fashion,14530.74
+512,BEAU-Cold-512,Beauty,7774.88
+513,BOOK-Pm-513,Books,4587.78
+514,GROC-Paper-514,Grocery,14861.55
+515,ELEC-Wrong-515,Electronics,14288.63
+516,GROC-Force-516,Grocery,6865.19
+517,BOOK-People-517,Books,8319.3
+518,ELEC-Degree-518,Electronics,7011.34
+519,GROC-Morning-519,Grocery,11938.07
+520,ELEC-Sense-520,Electronics,327.56
+521,GROC-Reveal-521,Grocery,11747.26
+522,FASH-Low-522,Fashion,2091.12
+523,GROC-Fact-523,Grocery,6098.64
+524,BOOK-Defense-524,Books,9509.92
+525,BOOK-Account-525,Books,1397.99
+526,SPOR-Character-526,Sports,3993.49
+527,GROC-Like-527,Grocery,1263.56
+528,ELEC-Attack-528,Electronics,3086.59
+529,BOOK-Thank-529,Books,6734.96
+530,FASH-Inside-530,Fashion,1515.88
+531,GROC-Point-531,Grocery,12465.94
+532,HOME-Surface-532,Home & Kitchen,1969.54
+533,BEAU-Employee-533,Beauty,901.97
+534,SPOR-Never-534,Sports,6582.37
+535,BOOK-Get-535,Books,6015.73
+536,ELEC-Whether-536,Electronics,5833.53
+537,BEAU-Outside-537,Beauty,2716.19
+538,FASH-Until-538,Fashion,13638.32
+539,HOME-Military-539,Home & Kitchen,4305.84
+540,FASH-Magazine-540,Fashion,664.54
+541,SPOR-Maintain-541,Sports,9312.11
+542,BOOK-Parent-542,Books,4532.31
+543,BEAU-Among-543,Beauty,13259.26
+544,BEAU-Since-544,Beauty,1055.54
+545,HOME-Benefit-545,Home & Kitchen,5837.78
+546,BEAU-Field-546,Beauty,3111.95
+547,GROC-Race-547,Grocery,7958.34
+548,BOOK-Upon-548,Books,14912.2
+549,SPOR-Why-549,Sports,11953.47
+550,BEAU-Loss-550,Beauty,11761.45
+551,HOME-Hand-551,Home & Kitchen,7273.31
+552,GROC-School-552,Grocery,7347.49
+553,SPOR-Thousand-553,Sports,7610.54
+554,BEAU-Seek-554,Beauty,4165.97
+555,ELEC-Structure-555,Electronics,4885.33
+556,FASH-Finish-556,Fashion,585.16
+557,GROC-Include-557,Grocery,11711.29
+558,ELEC-Position-558,Electronics,12158.51
+559,BEAU-Than-559,Beauty,8012.07
+560,GROC-Take-560,Grocery,8822.24
+561,FASH-To-561,Fashion,14613.6
+562,ELEC-Continue-562,Electronics,3830.68
+563,FASH-Just-563,Fashion,4107.93
+564,GROC-Enjoy-564,Grocery,11899.87
+565,BOOK-Country-565,Books,980.24
+566,FASH-We-566,Fashion,8699.03
+567,GROC-Prepare-567,Grocery,5918.07
+568,GROC-Significant-568,Grocery,14874.4
+569,FASH-Lay-569,Fashion,2765.09
+570,SPOR-Lot-570,Sports,4872.36
+571,BOOK-If-571,Books,10509.75
+572,SPOR-Whether-572,Sports,568.87
+573,BOOK-Reason-573,Books,5372.48
+574,SPOR-Cover-574,Sports,8519.56
+575,SPOR-Say-575,Sports,14233.27
+576,GROC-Outside-576,Grocery,14821.89
+577,BEAU-Beyond-577,Beauty,8200.55
+578,FASH-Increase-578,Fashion,7432.98
+579,ELEC-Say-579,Electronics,984.09
+580,SPOR-Young-580,Sports,3399.31
+581,SPOR-Animal-581,Sports,7248.14
+582,HOME-Education-582,Home & Kitchen,13780.76
+583,FASH-Value-583,Fashion,12125.71
+584,HOME-Truth-584,Home & Kitchen,10796.52
+585,GROC-Coach-585,Grocery,12687.62
+586,HOME-Eye-586,Home & Kitchen,1034.41
+587,FASH-Us-587,Fashion,8861.15
+588,FASH-Production-588,Fashion,11649.34
+589,GROC-Note-589,Grocery,7965.48
+590,HOME-Film-590,Home & Kitchen,14414.3
+591,HOME-Reflect-591,Home & Kitchen,10612.39
+592,BOOK-Whom-592,Books,6024.59
+593,ELEC-Audience-593,Electronics,5147.93
+594,HOME-Save-594,Home & Kitchen,2176.31
+595,FASH-She-595,Fashion,11025.43
+596,BEAU-Seven-596,Beauty,11908.86
+597,BEAU-Week-597,Beauty,9790.33
+598,FASH-Director-598,Fashion,10651.67
+599,SPOR-When-599,Sports,10449.37
+600,SPOR-Minute-600,Sports,11836.83
